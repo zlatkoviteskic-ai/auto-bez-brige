@@ -4,11 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="AUTO BEZ BRIGE – jedan kontakt za kompletnu brigu o vašem automobilu u Sarajevu.">
-<title>AUTO BEZ BRIGE | Jedan kontakt. Sve brige.</title>
+<meta name="description" content="AUTO BEZ BRIGE Sarajevo – nezavisni pregled polovnih automobila prije kupovine i profesionalna prodaja vozila.">
+<meta name="theme-color" content="#101713">
+<title>AUTO BEZ BRIGE | Kupujete ili prodajete automobil?</title>
 
 <style>
-:root {
+:root{
   --black:#101713;
   --black2:#18211b;
   --green:#9bd34b;
@@ -16,550 +17,460 @@
   --white:#fff;
   --muted:#a6afa8;
   --line:#e1e5df;
+  --text:#273129;
 }
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth;scroll-padding-top:30px}
-body {
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
   font-family:Arial,Helvetica,sans-serif;
   color:var(--black);
   background:var(--paper);
-  line-height:1.6;
+  line-height:1.65
 }
-a {text-decoration:none;color:inherit}
-.container {width:min(1180px,90%);margin:auto}
+a{text-decoration:none;color:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+.container{width:min(1160px,90%);margin:auto}
 
 /* HEADER */
-header {
+header{
   position:absolute;
-  top:0;left:0;width:100%;
+  top:0;
+  left:0;
+  width:100%;
   z-index:10;
   color:white;
-  border-bottom:1px solid rgba(255,255,255,.13);
+  border-bottom:1px solid rgba(255,255,255,.14)
 }
-nav {
-  min-height:88px;
+nav{
+  min-height:86px;
   display:flex;
   justify-content:space-between;
   align-items:center;
-  gap:30px;
+  gap:25px
 }
-.brand {
+.brand{
   display:flex;
   align-items:center;
-  gap:13px;
-  color:white;
+  gap:12px;
+  color:white
 }
-.brand-mark {width:39px;height:39px;flex-shrink:0}
-.brand-name {
-  font-size:17px;
+.brand-mark{width:39px;height:39px;flex-shrink:0}
+.brand-name{
+  font-size:16px;
   font-weight:800;
   letter-spacing:1.1px;
-  line-height:1.1;
+  line-height:1.15
 }
-.brand-name span {display:block;color:var(--green)}
-.nav-links {
+.brand-name span{display:block;color:var(--green)}
+.nav-links{
   display:flex;
   align-items:center;
-  gap:34px;
+  gap:30px;
   font-size:13px;
-  color:#e2e7e2;
+  color:#e2e7e2
 }
-.nav-links a {transition:.2s}
-.nav-links a:hover {color:var(--green)}
-.nav-contact {
+.nav-links a{transition:.2s}
+.nav-links a:hover{color:var(--green)}
+.nav-contact{
   border:1px solid rgba(255,255,255,.5);
-  padding:10px 18px;
-  border-radius:3px;
+  padding:10px 17px;
+  border-radius:3px
 }
 
 /* HERO */
-.hero {
-  min-height:720px;
+.hero{
+  min-height:690px;
   position:relative;
   display:flex;
   align-items:center;
   color:white;
   background:
-    linear-gradient(90deg,rgba(9,15,11,.96) 0%,rgba(9,15,11,.82) 42%,rgba(9,15,11,.18) 100%),
-    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85") center 58%/cover;
+    linear-gradient(90deg,
+      rgba(9,15,11,.97) 0%,
+      rgba(9,15,11,.86) 48%,
+      rgba(9,15,11,.32) 100%),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85")
+    center 58%/cover
 }
-.hero:after {
-  content:"";
-  position:absolute;
-  inset:auto 0 0;
-  height:100px;
-  background:linear-gradient(transparent,rgba(10,16,12,.45));
-  pointer-events:none;
-}
-.hero-content {
+.hero-content{
   position:relative;
   z-index:1;
-  max-width:720px;
-  padding-top:90px;
+  max-width:790px;
+  padding-top:95px
 }
-.eyebrow {
+.eyebrow,.section-kicker{
   color:var(--green);
   text-transform:uppercase;
-  letter-spacing:3px;
+  letter-spacing:2.5px;
   font-size:11px;
   font-weight:bold;
-  margin-bottom:25px;
+  margin-bottom:17px
 }
-.hero h1 {
-  font-size:clamp(48px,7vw,82px);
-  line-height:1.02;
-  letter-spacing:-4px;
+.hero h1{
+  font-size:clamp(43px,6.5vw,76px);
+  line-height:1.04;
+  letter-spacing:-3px;
   font-weight:700;
-  margin-bottom:27px;
+  margin-bottom:22px
 }
-.hero h1 span {color:var(--green)}
-.hero p {
+.hero h1 span{color:var(--green)}
+.hero p{
   color:#d0d7d1;
   font-size:17px;
   line-height:1.8;
-  max-width:550px;
-  margin-bottom:36px;
+  max-width:620px;
+  margin-bottom:32px
 }
-.hero-actions {
-  display:flex;
-  align-items:center;
-  gap:25px;
-  flex-wrap:wrap;
-}
-.button {
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.button{
   display:inline-flex;
   align-items:center;
   justify-content:center;
-  padding:15px 23px;
+  padding:14px 21px;
   background:var(--green);
   color:var(--black);
-  font-size:13px;
+  font-size:12px;
   font-weight:800;
-  letter-spacing:.3px;
+  letter-spacing:.4px;
   border-radius:3px;
-  transition:.2s;
+  transition:.2s
 }
-.button:hover {background:white;transform:translateY(-2px)}
-.text-link {
+.button:hover{background:white;transform:translateY(-2px)}
+.button-outline{
+  border:1px solid rgba(255,255,255,.6);
   color:white;
-  font-size:13px;
-  border-bottom:1px solid rgba(255,255,255,.5);
-  padding-bottom:5px;
+  background:transparent
 }
-.hero-note {
+.button-outline:hover{background:white;color:var(--black)}
+.hero-note{
   position:absolute;
-  z-index:2;
-  bottom:34px;
+  bottom:28px;
   right:5%;
   color:#d8ded9;
   font-size:10px;
   letter-spacing:2px;
-  text-transform:uppercase;
+  text-transform:uppercase
 }
 
-/* INTRO */
-.intro-strip {
-  background:var(--green);
-  padding:20px 0;
+/* TWO MAIN PATHS */
+.choice{background:var(--paper);padding:30px 0 34px}
+.choice-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px
 }
-.intro-inner {
+.choice-card{
+  position:relative;
+  overflow:hidden;
+  min-height:142px;
+  padding:27px 30px;
   display:flex;
   justify-content:space-between;
   align-items:center;
   gap:20px;
-}
-.intro-inner strong {
-  font-size:14px;
-  letter-spacing:.5px;
-}
-.intro-inner span {
-  font-size:12px;
-  color:#34432a;
-}
-
-/* GENERAL */
-.section {padding:105px 0}
-.section-head {max-width:690px;margin-bottom:48px}
-.section-kicker {
-  color:#739b3b;
-  font-size:11px;
-  text-transform:uppercase;
-  letter-spacing:2.5px;
-  font-weight:bold;
-  margin-bottom:15px;
-}
-.section-title {
-  font-size:clamp(32px,4vw,49px);
-  line-height:1.12;
-  letter-spacing:-2px;
-  margin-bottom:17px;
-}
-.section-intro {
-  color:#687269;
-  font-size:15px;
-  max-width:610px;
-  line-height:1.8;
-}
-
-/* SERVICE CARDS */
-.services {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  border-top:1px solid var(--line);
-  border-left:1px solid var(--line);
-}
-.service {
-  min-height:235px;
-  padding:31px;
-  background:var(--white);
-  border-right:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-  transition:.25s;
-  display:flex;
-  flex-direction:column;
-}
-.service:hover {
-  background:#f0f5e9;
-  transform:translateY(-3px);
-}
-.service-number {
-  font-size:11px;
-  color:#89948b;
-  letter-spacing:1px;
-  margin-bottom:28px;
-}
-.service h3 {
-  font-size:20px;
-  margin-bottom:10px;
-  letter-spacing:-.3px;
-}
-.service p {
-  color:#6c776e;
-  font-size:13px;
-  line-height:1.8;
-  margin-bottom:20px;
-}
-.service-link {
-  color:#638b31;
-  font-size:12px;
-  font-weight:bold;
-  margin-top:auto;
-  letter-spacing:.4px;
-}
-.service-link:hover {color:var(--black)}
-
-/* ABB BUY & SELL – GLAVNE KARTICE */
-
-.services.abb-main-services {
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:24px;
-  border:0;
-}
-
-.services.abb-main-services .service {
-  min-height:310px;
-  padding:42px;
-  border:1px solid #dce5d5;
-  border-top:5px solid #9bd34b;
+  background:var(--black2);
+  color:white;
+  border:1px solid #35443a;
   border-radius:5px;
-  background:#ffffff;
-  box-shadow:0 12px 30px rgba(16,23,19,.08);
-  transition:all .25s ease;
+  box-shadow:0 8px 22px rgba(16,23,19,.09);
+  transition:transform .22s,box-shadow .22s,border-color .22s
 }
-
-.services.abb-main-services .service:hover {
-  background:#f5f9f0;
-  transform:translateY(-6px);
-  box-shadow:0 18px 38px rgba(16,23,19,.13);
-}
-
-.services.abb-main-services .service-number {
-  color:#7da343;
-  font-size:12px;
-  font-weight:700;
-  letter-spacing:1.5px;
-  margin-bottom:35px;
-}
-
-.services.abb-main-services .service h3 {
-  font-size:27px;
-  font-weight:800;
-  letter-spacing:-.7px;
-  margin-bottom:16px;
-}
-
-.services.abb-main-services .service p {
-  font-size:15px;
-  line-height:1.9;
-  color:#59645b;
-  margin-bottom:28px;
-}
-
-.services.abb-main-services .service-link {
-  font-size:13px;
-  color:#638b31;
-  font-weight:800;
-  letter-spacing:.7px;
-}
-
-/* MOBILNI PRIKAZ */
-
-@media(max-width:700px) {
-  .services.abb-main-services {
-    grid-template-columns:1fr;
-    gap:16px;
-  }
-
-  .services.abb-main-services .service {
-    min-height:260px;
-    padding:30px;
-  }
-
-  .services.abb-main-services .service h3 {
-    font-size:24px;
-  }
-}
-
-/* DETAILED SERVICES */
-.details-section {padding:30px 0 100px}
-.detail-block {
-  background:white;
-  border:1px solid var(--line);
-  margin-bottom:22px;
-  padding:48px;
-  scroll-margin-top:25px;
-}
-.detail-heading {
-  display:grid;
-  grid-template-columns:150px 1fr;
-  gap:30px;
-  padding-bottom:28px;
-  border-bottom:1px solid var(--line);
-  margin-bottom:28px;
-}
-.detail-number {
-  color:#7da343;
-  font-size:12px;
-  font-weight:bold;
-  letter-spacing:2px;
-  padding-top:8px;
-}
-.detail-heading h2 {
-  font-size:clamp(25px,3vw,36px);
-  line-height:1.2;
-  letter-spacing:-1px;
-  margin-bottom:12px;
-}
-.detail-subtitle {
-  font-size:16px;
-  color:#687269;
-  font-weight:600;
-}
-.detail-content {
-  max-width:850px;
-  margin-left:180px;
-}
-.detail-content p {
-  color:#59645b;
-  font-size:14px;
-  line-height:1.9;
-  margin-bottom:20px;
-}
-.detail-content h3 {
-  font-size:16px;
-  margin:27px 0 13px;
-}
-.detail-content ul {
-  list-style:none;
-  display:grid;
-  gap:11px;
-  margin:15px 0 25px;
-}
-.detail-content li {
-  position:relative;
-  padding-left:22px;
-  color:#59645b;
-  font-size:14px;
-  line-height:1.75;
-}
-.detail-content li:before {
+.choice-card:before{
   content:"";
   position:absolute;
   left:0;
-  top:10px;
-  width:7px;
-  height:7px;
-  background:var(--green);
-  border-radius:50%;
+  top:0;
+  bottom:0;
+  width:5px;
+  background:var(--green)
 }
-.detail-emphasis {
-  padding:18px 22px;
-  background:#f0f5e9;
-  border-left:3px solid var(--green);
-  color:#354331 !important;
-  font-weight:600;
-  margin-top:25px;
+.choice-card:hover{
+  transform:translateY(-4px);
+  border-color:var(--green);
+  box-shadow:0 14px 28px rgba(16,23,19,.16)
 }
-.detail-back {
-  display:inline-block;
-  margin-top:10px;
-  color:#739b3b;
-  font-size:12px;
+.choice-label{
+  font-size:10px;
+  letter-spacing:1.8px;
   font-weight:bold;
+  color:var(--green);
+  margin-bottom:7px
+}
+.choice-card h2{
+  font-size:29px;
+  line-height:1.2;
+  letter-spacing:-.8px
+}
+.choice-card p{
+  font-size:13px;
+  color:#c1cbc3;
+  margin-top:7px
+}
+.choice-arrow{
+  width:43px;
+  height:43px;
+  flex:0 0 43px;
+  display:grid;
+  place-items:center;
+  border:1px solid rgba(155,211,75,.55);
+  border-radius:50%;
+  color:var(--green);
+  font-size:24px;
+  transition:background .2s,color .2s
+}
+.choice-card:hover .choice-arrow{
+  background:var(--green);
+  color:var(--black)
 }
 
-/* ABOUT */
-.about {
-  background:var(--black);
-  color:white;
-  position:relative;
-  overflow:hidden;
+/* SECTIONS */
+.section{padding:94px 0}
+.section-head{max-width:720px;margin-bottom:42px}
+.section-kicker{color:#739b3b;margin-bottom:13px}
+.section-title{
+  font-size:clamp(31px,4vw,46px);
+  line-height:1.13;
+  letter-spacing:-1.8px;
+  margin-bottom:15px
 }
-.about-grid {
+.section-intro{
+  color:#687269;
+  font-size:15px;
+  line-height:1.85;
+  max-width:650px
+}
+
+/* SERVICE PANELS */
+.service-grid{
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:90px;
-  align-items:center;
+  gap:22px
 }
-.about .section-title {max-width:530px}
-.about-copy {
-  color:#b9c3bb;
-  font-size:15px;
-  line-height:1.9;
-  max-width:520px;
+.service-card{
+  background:var(--white);
+  border:1px solid var(--line);
+  padding:34px;
+  min-height:100%
 }
-.about-list {display:grid;gap:0}
-.about-item {
-  padding:19px 0;
-  border-bottom:1px solid #344038;
+.service-top{
   display:flex;
+  justify-content:space-between;
   align-items:center;
-  gap:17px;
-  font-size:14px;
-  color:#e5eae5;
+  margin-bottom:22px
 }
-.about-check {
-  color:var(--green);
-  font-size:16px;
+.service-no{
+  font-size:10px;
+  color:#89948b;
+  letter-spacing:1.5px;
+  font-weight:bold
+}
+.service-symbol{
+  width:37px;
+  height:37px;
+  display:grid;
+  place-items:center;
+  border:1px solid #dce3d8;
+  color:#5f8136;
+  font-size:17px
+}
+.service-card h3{
+  font-size:25px;
+  letter-spacing:-.7px;
+  margin-bottom:10px
+}
+.service-card>p{
+  color:#687269;
+  font-size:14px;
+  line-height:1.8;
+  margin-bottom:22px
+}
+.service-card h4{font-size:13px;margin:19px 0 9px}
+.clean-list{
+  list-style:none;
+  display:grid;
+  gap:8px
+}
+.clean-list li{
+  font-size:13px;
+  color:#58645a;
+  padding-left:19px;
+  position:relative
+}
+.clean-list li:before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:9px;
+  width:6px;
+  height:6px;
+  background:var(--green);
+  border-radius:50%
+}
+.service-link{
+  display:inline-block;
+  margin-top:24px;
+  font-size:12px;
+  font-weight:bold;
+  border-bottom:1px solid #9ab77a;
+  padding-bottom:4px
 }
 
-/* HOW IT WORKS */
-.steps {
+/* SELL MODELS */
+.models{background:#edf1e9}
+.models-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px
+}
+.model{background:white;padding:28px;border:1px solid var(--line)}
+.model-tag{
+  font-size:10px;
+  color:#729642;
+  font-weight:bold;
+  letter-spacing:1.5px;
+  margin-bottom:11px
+}
+.model h3{font-size:20px;margin-bottom:9px}
+.model p{font-size:13px;color:#687269;line-height:1.8}
+
+/* PROCESS */
+.process-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:35px;
+  gap:32px
 }
-.step {border-top:1px solid #bfc8bd;padding-top:22px}
-.step-no {
+.step{border-top:1px solid #bfc8bd;padding-top:20px}
+.step-no{
   color:#7da343;
-  font-size:12px;
+  font-size:11px;
   letter-spacing:2px;
-  margin-bottom:24px;
+  margin-bottom:18px
 }
-.step h3 {font-size:20px;margin-bottom:10px}
-.step p {color:#687269;font-size:13px;line-height:1.8}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{color:#687269;font-size:13px;line-height:1.8}
 
-/* CONTACT */
-.contact {
-  background:#e9eee6;
-  padding:85px 0;
+/* TRUST */
+.trust{background:var(--black);color:white}
+.trust-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:75px;
+  align-items:center
 }
-.contact-inner {
+.trust .section-title{max-width:530px}
+.trust-copy{color:#b9c3bb;font-size:14px;line-height:1.9}
+.trust-points{display:grid;gap:0}
+.trust-point{
+  padding:16px 0;
+  border-bottom:1px solid #344038;
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  font-size:13px;
+  color:#e5eae5
+}
+.check{color:var(--green);font-weight:bold}
+.verified{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  border:1px solid rgba(155,211,75,.55);
+  padding:8px 12px;
+  color:var(--green);
+  font-size:10px;
+  font-weight:bold;
+  letter-spacing:1.4px;
+  margin-top:22px
+}
+.disclaimer{
+  font-size:11px;
+  color:#9da99f;
+  margin-top:15px;
+  line-height:1.7
+}
+
+/* CONTACT + FOOTER */
+.contact{background:#e9eee6;padding:78px 0}
+.contact-inner{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:35px;
+  gap:35px
 }
-.contact h2 {
-  font-size:clamp(30px,4vw,45px);
+.contact h2{
+  font-size:clamp(30px,4vw,43px);
   line-height:1.15;
-  letter-spacing:-1.5px;
-  margin-bottom:12px;
+  letter-spacing:-1.4px;
+  margin-bottom:10px
 }
-.contact p {color:#667168;font-size:14px}
-.contact-info {
-  display:grid;
-  gap:12px;
-  margin-top:25px;
+.contact p{color:#667168;font-size:14px}
+.contact-details{
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px 25px;
+  margin-top:19px;
+  font-size:13px;
+  color:#4e5a50
 }
-.contact-info a,
-.contact-info span {
-  color:#354331;
-  font-size:14px;
-}
-.contact-info a:hover {
-  color:#739b3b;
-}
-.contact-info strong {
-  display:inline-block;
-  min-width:75px;
-}
-.contact-company {
-  margin-top:22px;
-  padding-top:18px;
-  border-top:1px solid #cbd4c8;
-  color:#667168;
-  font-size:12px;
-}
-.footer-legal {
-  width:100%;
-  padding-top:20px;
-  border-top:1px solid #263129;
-  line-height:1.9;
-}
-/* FOOTER */
-footer {
+.contact-details a{border-bottom:1px solid #9aaa92}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+footer{
   background:#090e0b;
   color:#aab4ac;
-  padding:32px 0;
-  font-size:12px;
+  padding:30px 0;
+  font-size:11px
 }
-.footer-inner {
+.footer-inner{
   display:flex;
   justify-content:space-between;
   align-items:center;
-  gap:25px;
-  flex-wrap:wrap;
+  gap:20px;
+  flex-wrap:wrap
 }
-.footer-brand {
+.footer-brand{
   display:flex;
   align-items:center;
   gap:10px;
   color:white;
   font-weight:bold;
-  letter-spacing:1px;
+  letter-spacing:1px
 }
-.footer-brand svg {width:25px;height:25px}
+.footer-brand svg{width:25px;height:25px}
+.impressum{
+  color:#8d9990;
+  font-size:10px;
+  margin-top:16px;
+  line-height:1.7
+}
 
 /* RESPONSIVE */
-@media(max-width:850px) {
-  .hero {min-height:670px}
-  .services {grid-template-columns:repeat(2,1fr)}
-  .about-grid {grid-template-columns:1fr;gap:45px}
-  .contact-inner {align-items:flex-start;flex-direction:column}
-  .detail-heading {grid-template-columns:1fr;gap:8px}
-  .detail-content {margin-left:0}
+@media(max-width:850px){
+  .hero{min-height:650px}
+  .trust-grid{grid-template-columns:1fr;gap:35px}
+  .contact-inner{align-items:flex-start;flex-direction:column}
 }
-@media(max-width:600px) {
-  nav {min-height:75px}
-  .nav-links {gap:12px}
-  .nav-links a:not(.nav-contact) {display:none}
-  .brand-name {font-size:14px}
-  .brand-mark {width:33px;height:33px}
-  .hero {min-height:690px;background-position:58% center}
-  .hero h1 {letter-spacing:-2.5px}
-  .hero p {font-size:15px}
-  .hero-note {display:none}
-  .intro-inner {align-items:flex-start;flex-direction:column;gap:5px}
-  .section {padding:75px 0}
-  .services {grid-template-columns:1fr}
-  .service {min-height:190px;padding:25px}
-  .steps {grid-template-columns:1fr;gap:28px}
-  .footer-inner {align-items:flex-start;flex-direction:column}
-  .detail-block {padding:27px 22px}
-  .detail-heading {padding-bottom:20px}
-  .detail-content p,.detail-content li {font-size:13px}
-  .details-section {padding-bottom:65px}
+@media(max-width:650px){
+  nav{min-height:74px}
+  .nav-links{gap:10px}
+  .nav-links a:not(.nav-contact){display:none}
+  .brand-name{font-size:14px}
+  .brand-mark{width:33px;height:33px}
+  .hero{min-height:650px;background-position:58% center}
+  .hero h1{letter-spacing:-2px}
+  .hero p{font-size:15px}
+  .hero-note{display:none}
+  .choice{padding:22px 0 26px}
+  .choice-grid{grid-template-columns:1fr;gap:13px}
+  .choice-card{min-height:126px;padding:22px 23px}
+  .choice-card h2{font-size:25px}
+  .section{padding:70px 0}
+  .service-grid,.models-grid,.process-grid{grid-template-columns:1fr}
+  .service-card{padding:25px}
+  .process-grid{gap:25px}
+  .contact-actions{width:100%}
+  .contact-actions .button{flex:1}
+  .footer-inner{align-items:flex-start;flex-direction:column}
 }
 </style>
 </head>
@@ -567,204 +478,221 @@ footer {
 <body>
 
 <header>
-  <div class="container">
-    <nav>
-      <a href="#" class="brand" aria-label="AUTO BEZ BRIGE">
-        <svg class="brand-mark" viewBox="0 0 50 50" fill="none" aria-hidden="true">
-          <path d="M7 10H31M7 16H31M7 22H31M7 28H31M7 34H31M31 10V40M37 10V40M43 10V40"
-            stroke="#ffffff" stroke-width="2.5" stroke-linecap="square"/>
-        </svg>
-        <span class="brand-name">AUTO BEZ <span>BRIGE.</span></span>
-      </a>
-
-      <div class="nav-links">
-        <a href="#usluge">Usluge</a>
-        <a href="#o-nama">O nama</a>
-        <a href="#kako-radi">Kako funkcioniše</a>
-        <a href="#kontakt" class="nav-contact">Kontakt</a>
-      </div>
-    </nav>
-  </div>
+ <div class="container">
+  <nav>
+   <a href="#" class="brand" aria-label="AUTO BEZ BRIGE">
+    <svg class="brand-mark" viewBox="0 0 50 50" fill="none" aria-hidden="true">
+     <path d="M7 10H31M7 16H31M7 22H31M7 28H31M7 34H31M31 10V40M37 10V40M43 10V40" stroke="#ffffff" stroke-width="2.5" stroke-linecap="square"/>
+    </svg>
+    <span class="brand-name">AUTO BEZ <span>BRIGE.</span></span>
+   </a>
+   <div class="nav-links">
+    <a href="#kupujete">Kupujete auto?</a>
+    <a href="#prodajete">Prodajete auto?</a>
+    <a href="#o-nama">O ABB-u</a>
+    <a href="#kontakt" class="nav-contact">Kontakt</a>
+   </div>
+  </nav>
+ </div>
 </header>
 
 <section class="hero">
-  <div class="container">
-   <div class="hero-content">
-  <div class="eyebrow">Automotive concierge · Sarajevo</div>
-
-  <h1>Kupujte sigurnije.<br><span>Prodajte pametnije.</span></h1>
-
-  <p>
-    AUTO BEZ BRIGE pruža stručnu podršku pri kupovini i prodaji polovnih automobila.
-    Provjeravamo, savjetujemo i pomažemo vam da donesete bolju odluku.
-  </p>
-
-  <div class="hero-actions">
-    <a href="#buy-sell" class="button">UPOZNAJTE ABB</a>
-    <a href="#kontakt" class="text-link">Kontaktirajte nas →</a>
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">AUTO BEZ BRIGE · SARAJEVO</div>
+   <h1>Kupujete ili prodajete automobil?<br><span>Tu smo za vas.</span></h1>
+   <p>Nezavisna provjera polovnih vozila prije kupovine i profesionalna podrška pri prodaji automobila. Jasna procjena, konkretne informacije i jedan pouzdan kontakt.</p>
+   <div class="hero-actions">
+    <a href="#kupujete" class="button">KUPUJEM AUTOMOBIL</a>
+    <a href="#prodajete" class="button button-outline">PRODAJEM AUTOMOBIL</a>
+   </div>
   </div>
-</div>
-  </div>
-  <div class="hero-note">KUPUJTE SIGURNIJE. PRODAJTE PAMETNIJE.</div>
-</section>
-<!-- ABB SERVICES -->
-<!-- ABB BUY & SELL -->
-<section class="section" id="usluge">
-  <div class="container">
-
-    <div class="section-heading">
-      <h2 class="section-title">Kupujte sigurnije. Prodajte pametnije.</h2>
-      <p class="section-intro">
-        Pomažemo vam da sigurnije kupite polovni automobil
-        ili da svoj automobil kvalitetno pripremite i prodate.
-      </p>
-    </div>
-
-    <div class="services abb-main-services">
-
-      <a href="#abb-buy" class="service">
-        <div class="service-number">01 / ABB BUY</div>
-        <h3>KUPUJETE AUTO?</h3>
-        <p>Provjeravamo automobil prije kupovine i izrađujemo ABB izvještaj o njegovom stanju.</p>
-        <span class="service-link">PREGLED PRIJE KUPOVINE →</span>
-      </a>
-
-      <a href="#abb-sell" class="service">
-        <div class="service-number">02 / ABB SELL</div>
-        <h3>PRODAJETE AUTO?</h3>
-        <p>Pregledamo, pripremamo i pomažemo vam da kvalitetno predstavite i prodate automobil.</p>
-        <span class="service-link">POMOĆ PRI PRODAJI →</span>
-      </a>
-
-    </div>
-  </div>
+ </div>
+ <div class="hero-note">Jedan kontakt. Dobra odluka.</div>
 </section>
 
-<!-- DETAILED SERVICE DESCRIPTIONS -->
+<section class="choice" aria-label="Odaberite uslugu">
+ <div class="container choice-grid">
+  <a class="choice-card" href="#kupujete">
+   <div>
+    <div class="choice-label">ABB · PREGLED PRIJE KUPOVINE</div>
+    <h2>Kupujete auto?</h2>
+    <p>Provjerimo vozilo prije nego donesete odluku.</p>
+   </div>
+   <span class="choice-arrow">↗</span>
+  </a>
 
-
-
-<!-- ABOUT -->
-
-<!-- ABB BUY & SELL DETAILS -->
-<section class="details-section">
-  <div class="container">
-
-    <div class="detail-block" id="abb-buy">
-      <div class="detail-heading">
-        <div class="detail-number">01 / ABB BUY</div>
-        <div>
-          <h2>Kupujete polovni automobil?</h2>
-          <div class="detail-subtitle">
-            Provjerite automobil prije nego što donesete odluku o kupovini.
-          </div>
-        </div>
-      </div>
-
-      <div class="detail-content">
-        <p>
-          ABB obavlja nezavisni pregled polovnog automobila prije kupovine.
-          Cilj je da dobijete jasniju sliku o njegovom trenutnom stanju,
-          mogućim nedostacima i potencijalnim troškovima ulaganja.
-        </p>
-
-        <h3>Šta obuhvata ABB pregled?</h3>
-        <ul>
-          <li>Dijagnostičko očitavanje dostupnih elektronskih sistema i grešaka.</li>
-          <li>Mjerenje debljine laka radi uočavanja mogućih tragova popravki i lakiranja.</li>
-          <li>Vizuelni pregled motornog prostora, karoserije i unutrašnjosti.</li>
-          <li>Provjeru dostupnih mehaničkih komponenti i stanja vozila.</li>
-          <li>Termičku provjeru dostupnih površina motora.</li>
-          <li>Probnu vožnju kada uslovi i saglasnost vlasnika to omogućavaju.</li>
-          <li>Fotografisanje i evidentiranje uočenih nedostataka.</li>
-        </ul>
-
-        <h3>Šta dobijate?</h3>
-        <ul>
-          <li>ABB izvještaj o pregledanom vozilu.</li>
-          <li>Pregled uočenih nedostataka i potencijalnih ulaganja.</li>
-          <li>Stručno mišljenje koje vam pomaže pri donošenju odluke.</li>
-          <li>Preporuku za dodatnu provjeru u partnerskom servisu kada je potrebna.</li>
-        </ul>
-
-        <p class="detail-emphasis">
-          ABB pregled predstavlja procjenu stanja vozila u trenutku pregleda.
-          Ne predstavlja garanciju da vozilo nema skrivenih ili budućih kvarova.
-        </p>
-        <a href="#kontakt" class="button">ZAKAŽITE ABB PREGLED</a>
-      </div>
-    </div>
-
-    <div class="detail-block" id="abb-sell">
-      <div class="detail-heading">
-        <div class="detail-number">02 / ABB SELL</div>
-        <div>
-          <h2>Prodajete polovni automobil?</h2>
-          <div class="detail-subtitle">
-            Pripremite vozilo za tržište i prepustite nam organizaciju prodaje.
-          </div>
-        </div>
-      </div>
-
-      <div class="detail-content">
-        <p>
-          ABB vam pomaže da automobil pripremite za prodaju, realno procijenite
-          njegovu tržišnu vrijednost i kvalitetno ga predstavite potencijalnim kupcima.
-        </p>
-
-        <h3>Priprema vozila za prodaju</h3>
-        <ul>
-          <li>Pregled trenutnog stanja automobila.</li>
-          <li>Preporuke za potrebne i isplative intervencije.</li>
-          <li>Organizacija čišćenja i pripreme vozila.</li>
-          <li>Fotografisanje i priprema kvalitetne prezentacije.</li>
-          <li>Procjena tržišne cijene i savjetovanje o oglašavanju.</li>
-        </ul>
-
-        <h3>Posredovanje u prodaji</h3>
-        <ul>
-          <li>Priprema i objavljivanje oglasa.</li>
-          <li>Komunikacija sa zainteresovanim kupcima.</li>
-          <li>Organizacija termina za pregled vozila.</li>
-          <li>Podrška u pregovorima i realizaciji prodaje.</li>
-        </ul>
-
-        <p class="detail-emphasis">
-          ABB će za prodaju prihvatati samo vozila koja je lično pregledao
-          i za koja je izrađen ABB izvještaj. Cilj je da kupci imaju više
-          povjerenja u vozila predstavljena preko ABB-a.
-        </p>
-        <a href="#kontakt" class="button">POVJERITE NAM PRODAJU</a>
-      </div>
-    </div>
-
-  </div>
+  <a class="choice-card" href="#prodajete">
+   <div>
+    <div class="choice-label">ABB · PROFESIONALNA PRODAJA</div>
+    <h2>Prodajete auto?</h2>
+    <p>Prepustite nam pripremu i organizaciju prodaje.</p>
+   </div>
+   <span class="choice-arrow">↗</span>
+  </a>
+ </div>
 </section>
 
+<section class="section" id="kupujete">
+ <div class="container">
+  <div class="section-head">
+   <div class="section-kicker">01 · KUPUJETE AUTOMOBIL</div>
+   <h2 class="section-title">Prije nego kupite, saznajte šta zaista kupujete.</h2>
+   <p class="section-intro">Dolazimo na lokaciju vozila i obavljamo detaljan pregled dostupnih sistema i vidljivog stanja automobila. Nakon pregleda dobijate ABB izvještaj sa nalazima, uočenim nedostacima i preporukama.</p>
+  </div>
 
+  <div class="service-grid">
+   <article class="service-card">
+    <div class="service-top">
+     <span class="service-no">MOBILNI PREGLED VOZILA</span>
+     <span class="service-symbol">⌕</span>
+    </div>
+    <h3>Šta obuhvata pregled?</h3>
+    <p>Pregled se obavlja na lokaciji prodavca ili drugoj dogovorenoj lokaciji, uz korištenje profesionalne dijagnostičke i mjerne opreme.</p>
+    <h4>Kontrolišemo, u mjeri u kojoj je dostupno:</h4>
+    <ul class="clean-list">
+     <li>Elektronske sisteme i dijagnostičke greške</li>
+     <li>Podatke o kilometraži dostupne kroz upravljačke module</li>
+     <li>Debljinu laka i tragove ranijih popravki</li>
+     <li>Vidljive tragove korozije i oštećenja karoserije</li>
+     <li>Motorni prostor, curenja i vidljive mehaničke nepravilnosti</li>
+     <li>Akumulator, pokretanje i punjenje, gdje je primjenjivo</li>
+     <li>Enterijer, komande, opremu, gume i vidljivo stanje kočnica</li>
+     <li>Probnu vožnju, ako uslovi i vlasnik to dozvole</li>
+    </ul>
+   </article>
 
+   <article class="service-card">
+    <div class="service-top">
+     <span class="service-no">ABB IZVJEŠTAJ</span>
+     <span class="service-symbol">✓</span>
+    </div>
+    <h3>Ne dobijate samo mišljenje. Dobijate nalaz.</h3>
+    <p>Nakon pregleda pripremamo strukturiran izvještaj koji vam pomaže da razumijete stanje vozila i realnije procijenite odluku o kupovini.</p>
+    <h4>U izvještaju navodimo:</h4>
+    <ul class="clean-list">
+     <li>Identifikaciju pregledanog vozila</li>
+     <li>Obavljene provjere i korištene metode</li>
+     <li>Uočene nedostatke i nepravilnosti</li>
+     <li>Stavke koje zahtijevaju dodatnu provjeru</li>
+     <li>Preporuku i zaključak na osnovu pregleda</li>
+    </ul>
+    <a class="service-link" href="#kontakt">ZAKAŽITE PREGLED →</a>
+   </article>
+  </div>
+ </div>
+</section>
 
-<!-- FOOTER -->
+<section class="section models" id="prodajete">
+ <div class="container">
+  <div class="section-head">
+   <div class="section-kicker">02 · PRODAJETE AUTOMOBIL</div>
+   <h2 class="section-title">Vaš automobil zaslužuje ozbiljnu prezentaciju.</h2>
+   <p class="section-intro">Pomažemo vam da vozilo pripremite za tržište, predstavite ga kupcima i organizujete prodaju. Način saradnje prilagođavamo vozilu i vašim potrebama.</p>
+  </div>
+
+  <div class="models-grid">
+   <article class="model">
+    <div class="model-tag">MODEL SARADNJE 01</div>
+    <h3>Posredovanje u prodaji</h3>
+    <p>Vozilo ostaje kod vas, a ABB vodi dogovorene aktivnosti prodaje: procjenu tržišne cijene, pripremu oglasa, fotografisanje, komunikaciju sa zainteresovanim kupcima, organizaciju pregleda i podršku u pregovorima.</p>
+   </article>
+
+   <article class="model">
+    <div class="model-tag">MODEL SARADNJE 02</div>
+    <h3>Komisiona prodaja</h3>
+    <p>ABB preuzima širu ulogu u procesu prodaje, u skladu s posebnim ugovorom. Ugovaramo uslove, minimalnu cijenu, proviziju, način čuvanja vozila, odgovornost i isplatu nakon realizacije prodaje.</p>
+   </article>
+  </div>
+
+  <div style="margin-top:24px">
+   <a class="service-link" href="#kontakt">RAZGOVARAJMO O PRODAJI VAŠEG VOZILA →</a>
+  </div>
+ </div>
+</section>
+
+<section class="section trust" id="o-nama">
+ <div class="container trust-grid">
+  <div>
+   <div class="section-kicker">ZAŠTO AUTO BEZ BRIGE?</div>
+   <h2 class="section-title">Povjerenje se gradi pregledom, činjenicama i odgovornošću.</h2>
+   <p class="trust-copy">ABB je usmjeren na dvije važne odluke u životu svakog automobila – kupovinu i prodaju. Naš cilj je da klijent dobije jasne informacije, realnu sliku stanja vozila i profesionalnu podršku tokom procesa.</p>
+   <div class="verified">ABB VERIFIED · PREGLEDANO OD ABB-a</div>
+   <p class="disclaimer">Oznaka ABB VERIFIED potvrđuje da je vozilo pregledano i da postoji ABB izvještaj. Ne predstavlja fabričku garanciju, osiguranje niti obećanje da vozilo nema nedostataka.</p>
+  </div>
+
+  <div class="trust-points">
+   <div class="trust-point"><span class="check">✓</span><span>Pregled obavlja ABB lično, uz odgovarajuću dijagnostičku i mjernu opremu.</span></div>
+   <div class="trust-point"><span class="check">✓</span><span>Svaki nalaz se dokumentuje u izvještaju, a ne ostaje samo usmeno mišljenje.</span></div>
+   <div class="trust-point"><span class="check">✓</span><span>Vozila koja ABB prihvata za prodaju prethodno prolaze ABB pregled.</span></div>
+   <div class="trust-point"><span class="check">✓</span><span>Ako je za pouzdan zaključak potrebna dizalica ili specijalistički servis, to jasno navodimo i predlažemo dodatnu provjeru.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="container">
+  <div class="section-head">
+   <div class="section-kicker">JASAN POSTUPAK</div>
+   <h2 class="section-title">Kako funkcioniše saradnja?</h2>
+   <p class="section-intro">Bez komplikacija i nejasnih koraka. Prvo razgovaramo, zatim dogovaramo obim usluge i termin.</p>
+  </div>
+
+  <div class="process-grid">
+   <article class="step">
+    <div class="step-no">KORAK 01</div>
+    <h3>Kontaktirate ABB</h3>
+    <p>Kažete nam da li kupujete ili prodajete vozilo i dostavite osnovne informacije.</p>
+   </article>
+   <article class="step">
+    <div class="step-no">KORAK 02</div>
+    <h3>Dogovaramo detalje</h3>
+    <p>Definišemo uslugu, lokaciju, termin i uslove saradnje prije početka posla.</p>
+   </article>
+   <article class="step">
+    <div class="step-no">KORAK 03</div>
+    <h3>Dobijate podršku i nalaz</h3>
+    <p>Obavljamo dogovorene aktivnosti i dostavljamo vam jasne informacije o rezultatu.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="kontakt">
+ <div class="container contact-inner">
+  <div>
+   <div class="section-kicker">KONTAKT</div>
+   <h2>Napravite sljedeći korak uz ABB.</h2>
+   <p>Pošaljite nam poruku i ukratko opišite šta vam je potrebno.</p>
+   <div class="contact-details">
+    <a href="tel:+38761617181">061 617 181</a>
+    <a href="mailto:info@zelecar.com">info@zelecar.com</a>
+    <span>Sarajevo, Branilaca Sarajeva 39</span>
+   </div>
+  </div>
+
+  <div class="contact-actions">
+   <a class="button" href="https://wa.me/38761617181" target="_blank" rel="noopener">POŠALJITE WHATSAPP</a>
+   <a class="button" href="mailto:info@zelecar.com">POŠALJITE E-MAIL</a>
+  </div>
+ </div>
+</section>
+
 <footer>
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <svg viewBox="0 0 50 50" fill="none" aria-hidden="true">
-        <path d="M7 10H31M7 16H31M7 22H31M7 28H31M7 34H31M31 10V40M37 10V40M43 10V40"
-          stroke="#9bd34b" stroke-width="2.5" stroke-linecap="square"/>
-      </svg>
-      AUTO BEZ BRIGE.
-    </div>
-
-    <div>© 2026 AUTO BEZ BRIGE. Sva prava zadržana.</div>
-    <div>Kupujte sigurnije. Prodajte pametnije.</div>
-
-    <div class="footer-legal">
-      <strong>IMPRESUM</strong><br>
-      Vlasnik: ZELE d.o.o. Sarajevo<br>
-      Djelatnost: Društvo za promet i usluge<br>
-      Sjedište: Branilaca Sarajeva 39, Sarajevo<br>
-      Telefon: 061 617 181<br>
-      E-mail: info@zelecar.com
-    </div>
+ <div class="container">
+  <div class="footer-inner">
+   <div class="footer-brand">
+    <svg viewBox="0 0 50 50" fill="none" aria-hidden="true">
+     <path d="M7 10H31M7 16H31M7 22H31M7 28H31M7 34H31M31 10V40M37 10V40M43 10V40" stroke="#9bd34b" stroke-width="2.5" stroke-linecap="square"/>
+    </svg>
+    AUTO BEZ BRIGE.
+   </div>
+   <div>© 2026 AUTO BEZ BRIGE. Sva prava zadržana.</div>
+   <div>Jedan kontakt. Dobra odluka.</div>
   </div>
+  <div class="impressum">Usluge pruža ZELE d.o.o. Sarajevo. Kontakt adresa: Branilaca Sarajeva 39, Sarajevo. Podaci o pravnom sjedištu i registraciji društva navode se u skladu sa zvaničnim registracionim podacima.</div>
+ </div>
 </footer>
+
+</body>
+</html>
