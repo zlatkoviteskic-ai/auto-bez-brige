@@ -316,6 +316,151 @@ nav{
   padding-bottom:4px
 }
 
+/* ABB BUY - VIZUELNO ISTAKNUTA SEKCIJA */
+.buy-section {
+  background: #e9eee6;
+  position: relative;
+  border-top: 1px solid #d4dfce;
+  border-bottom: 1px solid #d4dfce;
+}
+
+.buy-section .section-head {
+  max-width: 780px;
+  margin-bottom: 46px;
+}
+
+.buy-section .section-kicker {
+  color: #638d32;
+  font-weight: 800;
+}
+
+.buy-section .section-title {
+  color: #101713;
+}
+
+.buy-section .section-intro {
+  color: #3f4c41;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.buy-section .service-grid {
+  gap: 24px;
+}
+
+.buy-section .service-card {
+  background: #ffffff;
+  border: 1px solid #c7d2c3;
+  border-top: 5px solid #9bd34b;
+  padding: 36px;
+  box-shadow: 0 12px 30px rgba(16, 23, 19, .09);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.buy-section .service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 17px 36px rgba(16, 23, 19, .13);
+}
+
+.buy-section .service-no {
+  color: #587b32;
+  font-weight: 800;
+}
+
+.buy-section .service-symbol {
+  background: #f0f7e8;
+  border: 1px solid #b7cf9e;
+  color: #527c2b;
+  font-weight: bold;
+}
+
+.buy-section .service-card h3 {
+  color: #101713;
+  font-size: 26px;
+}
+
+.buy-section .service-card > p {
+  color: #465248;
+  font-size: 14px;
+}
+
+.buy-section .service-card h4 {
+  color: #18211b;
+  font-size: 14px;
+}
+
+.buy-section .clean-list {
+  gap: 11px;
+}
+
+.buy-section .clean-list li {
+  color: #354238;
+  font-size: 14px;
+}
+
+.buy-section .clean-list li:before {
+  width: 7px;
+  height: 7px;
+  background: #82bd38;
+}
+
+.buy-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 27px;
+}
+
+.buy-actions .service-link {
+  margin-top: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 19px;
+  background: #101713;
+  color: #ffffff;
+  border: 1px solid #101713;
+  font-size: 11px;
+  letter-spacing: .5px;
+  font-weight: 800;
+  transition: .2s;
+}
+
+.buy-actions .service-link:hover {
+  background: #26352a;
+  border-color: #26352a;
+}
+
+.buy-actions .price-link {
+  background: #ffffff;
+  color: #263b22;
+  border: 1px solid #9abd78;
+}
+
+.buy-actions .price-link:hover {
+  background: #f0f7e8;
+  border-color: #739b3b;
+}
+
+@media(max-width:650px) {
+  .buy-section .service-card {
+    padding: 25px;
+  }
+
+  .buy-section .section-intro {
+    font-size: 15px;
+  }
+
+  .buy-actions {
+    width: 100%;
+  }
+
+  .buy-actions .service-link {
+    width: 100%;
+  }
+}
+
 /* SELL MODELS */
 .models{background:#edf1e9}
 .models-grid{
@@ -533,7 +678,7 @@ footer{
  </div>
 </section>
 
-<section class="section" id="kupujete">
+<section class="section buy-section" id="kupujete">
  <div class="container">
   <div class="section-head">
    <div class="section-kicker">01 · KUPUJETE AUTOMOBIL</div>
@@ -577,7 +722,17 @@ footer{
      <li>Stavke koje zahtijevaju dodatnu provjeru</li>
      <li>Preporuku i zaključak na osnovu pregleda</li>
     </ul>
-    <a class="service-link" href="#kontakt">ZAKAŽITE PREGLED →</a>
+    
+<div class="buy-actions">
+  <a class="service-link" href="#kontakt">
+    ZAKAŽITE PREGLED →
+  </a>
+
+  <a class="service-link price-link" href="#cjenovnik">
+    POGLEDAJTE NAŠ CJENOVNIK →
+  </a>
+</div>
+
    </article>
   </div>
  </div>
