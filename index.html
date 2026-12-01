@@ -487,22 +487,38 @@ nav{
 }
 
 /* SELL MODELS */
+
+/* SELL MODELS */
 .models{background:#edf1e9}
 .models-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:22px;
 }
-.model{background:white;padding:28px;border:1px solid var(--line)}
+.model{
+ background:white;
+ padding:34px;
+ border:1px solid var(--line);
+ min-height:100%;
+ display:flex;
+ flex-direction:column;
+}
 .model-tag{
-  font-size:10px;
-  color:#729642;
-  font-weight:bold;
-  letter-spacing:1.5px;
-  margin-bottom:11px
+ font-size:10px;
+ color:#729642;
+ font-weight:bold;
+ letter-spacing:1.5px;
+ margin-bottom:11px;
 }
-.model h3{font-size:20px;margin-bottom:9px}
-.model p{font-size:13px;color:#687269;line-height:1.8}
+.model h3{font-size:25px;letter-spacing:-.7px;margin-bottom:10px}
+.model p{font-size:14px;color:#687269;line-height:1.8}
+.model .clean-list{margin-top:8px}
+.model h4{font-size:13px;margin:22px 0 9px}
+.model .service-link{
+ margin-top:auto;
+ padding-top:24px;
+ align-self:flex-start;
+}
 
 /* PROCESS */
 .process-grid{
@@ -774,6 +790,8 @@ footer{
   <div class="models-grid">
    
 <div class="models-grid">
+ 
+<div class="models-grid">
   <article class="model">
     <div class="model-tag">ABB SELL · NAŠA USLUGA</div>
     <h3>ABB SELL – Kompletno posredovanje</h3>
@@ -798,15 +816,10 @@ footer{
     </ul>
     <h4>Uslov naplate provizije</h4>
     <p>Provizija se naplaćuje isključivo ako ABB dovede kupca i prodaja bude realizovana. Ako vlasnik sam pronađe kupca, ABB ne naplaćuje proviziju za posredovanje.</p>
+
+    <a class="service-link" href="#kontakt">RAZGOVARAJMO O PRODAJI VAŠEG VOZILA →</a>
   </article>
 </div>
-
-
-  <div style="margin-top:24px">
-   <a class="service-link" href="#kontakt">RAZGOVARAJMO O PRODAJI VAŠEG VOZILA →</a>
-  </div>
- </div>
-</section>
 
 <section class="section trust" id="o-nama">
  <div class="container trust-grid">
