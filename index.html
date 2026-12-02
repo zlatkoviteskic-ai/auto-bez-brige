@@ -78,6 +78,34 @@ nav{
   border-radius:3px
 }
 
+/* ABB ANIMIRANI SLOGAN */
+.abb-slogan{
+ background:#101713;
+ color:#ffffff;
+ text-align:center;
+ padding:15px 12px;
+ border-bottom:1px solid rgba(155,211,75,.35);
+ overflow:hidden;
+}
+
+.abb-slogan span{
+ display:inline-block;
+ font-size:15px;
+ font-weight:700;
+ letter-spacing:2px;
+ animation:sloganFade 5s infinite;
+}
+
+.abb-slogan span::after{
+ content:"";
+}
+
+@keyframes sloganFade{
+ 0%, 10%{opacity:0;transform:translateY(8px)}
+ 20%, 75%{opacity:1;transform:translateY(0)}
+ 90%, 100%{opacity:0;transform:translateY(-8px)}
+}
+
 /* HERO */
 .hero{
   min-height:690px;
@@ -719,6 +747,10 @@ footer{
   </nav>
  </div>
 </header>
+
+<div class="abb-slogan">
+  <span>KUPUJTE SIGURNIJE. &nbsp; PRODAJTE PAMETNIJE.</span>
+</div>
 
 <section class="hero">
  <div class="container">
